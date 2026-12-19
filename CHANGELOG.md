@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.2.2](https://github.com/xseman/log4js-layout-json/compare/v0.2.1...v0.2.2) (2026-12-19)
+
+
+### Build System
+
+* migrate to bun & publish via npm trusted publisher ([#8](https://github.com/xseman/log4js-layout-json/issues/8)) ([1aceefb](https://github.com/xseman/log4js-layout-json/commit/1aceefb2c81c1546bc5dd1f354d611c18ed7e881))
+* move to Bun 1.5 and TypeScript 7.1.2 ([#10](https://github.com/xseman/log4js-layout-json/issues/10)) ([9b5c0b3](https://github.com/xseman/log4js-layout-json/commit/9b5c0b38580b7078a7aeccd28531a1b772ee3ed9))
+
+
+### Maintenance
+
+* bump xseman/coverage to v0.4.1 ([#11](https://github.com/xseman/log4js-layout-json/issues/11)) ([9376217](https://github.com/xseman/log4js-layout-json/commit/9376217c7a35ebf2cc502ceac90841e61c8120d0))
+
 ## [0.2.1](https://github.com/xseman/log4js-layout-json/compare/v0.2.0...v0.2.1) (2024-12-22)
 
 
